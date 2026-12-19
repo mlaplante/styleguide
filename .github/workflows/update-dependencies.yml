@@ -15,6 +15,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          # npm install below runs third-party install scripts; keep the
+          # write-scoped token out of .git/config while they run.
+          # create-pull-request sets up its own auth from the token.
+          persist-credentials: false
 
       - uses: actions/setup-node@v7
         with:
