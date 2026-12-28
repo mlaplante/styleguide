@@ -16,10 +16,10 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",
-    "@fontsource-variable/space-grotesk": "^5.3.1",
-    "@fontsource/poppins": "^5.3.1",
-    "@fontsource/roboto-mono": "^5.3.1",
-    "astro": "^7.5.2"
+    "@fontsource-variable/space-grotesk": "^6.0.1",
+    "@fontsource/poppins": "^6.0.0",
+    "@fontsource/roboto-mono": "^6.0.1",
+    "astro": "^7.5.3"
   },
   "devDependencies": {
     "prettier": "^3.10.3",
